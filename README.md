@@ -9,6 +9,7 @@
 - **Dranbleiben** – Gewohnheiten (APK in `apks/`)
 - **Teller** – Ernährungstagebuch und Rezepte (APK in `apks/`)
 - **Blickdicht** – PDFs schwärzen/ändern, offline (APK in `apks/`)
+- **Funkstille** – Fokuszeiten und Abend-Deckel für die Helligkeit, offline (APK in `apks/`)
 - **Microstakes Coach** – Poker lernen, [Web-Version](https://fymisterion.github.io/microstakes-coach/)
 
 Diese Repo enthält nur die Seite und die fertigen APKs, keinen Quellcode. Neuere APKs liegen direkt in `apks/` und werden von GitHub Pages ausgeliefert (kein Release nötig).

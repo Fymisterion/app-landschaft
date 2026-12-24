@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kopf · Körper · Können</title>
-<meta name="description" content="Sechs kleine Android-Apps, die zusammenarbeiten: Kopffrei, Dranbleiben, Eigengewicht, Teller, Blickdicht und Microstakes Coach. Offline, ohne Konto, ohne Werbung – auf Wunsch mit Claude verbunden.">
+<meta name="description" content="Sieben kleine Android-Apps, die zusammenarbeiten: Kopffrei, Dranbleiben, Funkstille, Eigengewicht, Teller, Blickdicht und Microstakes Coach. Offline, ohne Konto, ohne Werbung – auf Wunsch mit Claude verbunden.">
 <style>
   @font-face { font-family: "Bricolage Grotesque"; font-weight: 600 800; font-display: swap; src: url(fonts/BricolageGrotesque_800ExtraBold.ttf) format("truetype"); }
   @font-face { font-family: "IBM Plex Mono"; font-weight: 500; font-display: swap; src: url(fonts/IBMPlexMono_600SemiBold.ttf) format("truetype"); }
@@ -17,6 +17,7 @@
     --teller: #9A6212; --teller-soft: #FBF1DC;
     --blick: #2F4858; --blick-soft: #E4ECF0;
     --dran: #B4235A; --dran-soft: #FCE7EE;
+    --funk: #5B4B8A; --funk-soft: #ECE8F6;
   }
   @media (prefers-color-scheme: dark) {
     :root:not([data-theme="light"]) {
@@ -26,6 +27,7 @@
       --teller: #F2C14E; --teller-soft: #33270F;
       --blick: #9CC3D8; --blick-soft: #15232B;
       --dran: #FFB0C8; --dran-soft: #3A1624;
+      --funk: #C3B5F0; --funk-soft: #221C36;
     }
   }
   :root[data-theme="dark"] {
@@ -35,6 +37,7 @@
     --teller: #F2C14E; --teller-soft: #33270F;
     --blick: #9CC3D8; --blick-soft: #15232B;
     --dran: #FFB0C8; --dran-soft: #3A1624;
+    --funk: #C3B5F0; --funk-soft: #221C36;
   }
   * { box-sizing: border-box; }
   body { margin: 0; background: var(--bg); color: var(--text); font: 400 17px/1.6 "IBM Plex Sans", system-ui, sans-serif; }
@@ -56,6 +59,7 @@
   .app.teller { --accent: var(--teller); --soft: var(--teller-soft); }
   .app.blick { --accent: var(--blick); --soft: var(--blick-soft); }
   .app.dran { --accent: var(--dran); --soft: var(--dran-soft); }
+  .app.funk { --accent: var(--funk); --soft: var(--funk-soft); }
   .role { font: 500 13px "IBM Plex Mono", monospace; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); }
   .app p { margin: 0; color: var(--muted); }
   .app ul { margin: 0; padding-left: 18px; font-size: 15px; }
@@ -89,7 +93,7 @@
 <body>
 <main>
   <h1><span class="a">Kopf</span> <span class="dot">·</span> <span class="b">Körper</span> <span class="dot">·</span> <span class="c">Können</span></h1>
-  <p class="lead">Sechs kleine Android-Apps, die jede für sich funktionieren und zusammen ein persönliches System ergeben: organisieren, dranbleiben, trainieren, gut essen, Privates schützen, dazulernen.</p>
+  <p class="lead">Sieben kleine Android-Apps, die jede für sich funktionieren und zusammen ein persönliches System ergeben: organisieren, dranbleiben, abschalten, trainieren, gut essen, Privates schützen, dazulernen.</p>
   <div class="pills">
     <span class="pill">offline</span><span class="pill">kein Konto</span><span class="pill">Claude-Verbindung optional</span><span class="pill">keine Werbung</span><span class="pill">Deutsch</span>
   </div>
@@ -169,6 +173,22 @@
         <a class="btn" href="apks/Blickdicht.apk">APK laden · 1,1 MB</a>
       </div>
       <span class="meta">Vorschau 0.2.0 · ab Android 8 · Wort antippen ab Android 15</span>
+    </article>
+
+    <article class="app funk">
+      <span class="role">Kopf · abschalten</span>
+      <h3>Funkstille</h3>
+      <p>Fokuszeiten, in denen nur ausgewählte Apps gehen, und ein Abend-Deckel für die Helligkeit.</p>
+      <ul>
+        <li>Zeitpläne und Schnellstart mit 25, 50 oder 90 Minuten</li>
+        <li>Vorzeitig raus erst nach 30 Minuten Wartezeit</li>
+        <li>Abends Helligkeit gedeckelt, tagsüber unangetastet</li>
+        <li>Kein Internet, alles bleibt auf dem Gerät</li>
+      </ul>
+      <div class="actions">
+        <a class="btn" href="apks/Funkstille.apk">APK laden · 0,9 MB</a>
+      </div>
+      <span class="meta">Vorschau 0.1.0 · ab Android 8</span>
     </article>
 
     <article class="app koennen">
@@ -255,6 +275,7 @@
   <p class="meta">SHA-256 Teller.apk: <code>111cfe78d9c042ca0539c45eb0901c7ee360ce3544cdda72ddf69c7e73d3229c</code></p>
   <p class="meta">SHA-256 Dranbleiben.apk: <code>83bd1c28d9ce62514a86ca7b139735bc4e226881417a763ee8875176d5aaacb0</code></p>
   <p class="meta">SHA-256 Blickdicht.apk: <code>5cac4591f6dfc6c8e9c3123c9fb02452fb2983defe848e84244ca124330c2f10</code></p>
+  <p class="meta">SHA-256 Funkstille.apk: <code>d31163525d389a6b3e17f7ff3af5aff7c18075ce0f361718009474759f6a979e</code></p>
 
   <footer>Kopf · Körper · Können – privates Projekt. Keine Analyse, keine Cookies, keine fremden Server auf dieser Seite. Schriften: Bricolage Grotesque und IBM Plex (SIL Open Font License).</footer>
 </main>
